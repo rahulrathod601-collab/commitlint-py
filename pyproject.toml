@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "commitlint-py"
+version = "0.1.0"
+description = "Zero-dependency Python CLI to check Git commit messages against Conventional Commits."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Raahul Raathod"}]
+keywords = ["git", "commit", "conventional-commits", "cli", "linter"]
+
+[project.scripts]
+commitlint-py = "commitlint_py:main"
+
+[tool.setuptools]
+py-modules = ["commitlint_py"]
